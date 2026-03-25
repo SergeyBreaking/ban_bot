@@ -1,0 +1,9 @@
+flask
+requests
+asyncio
+sqlalchemy-utils
+psycopg2-binary
+gunicorn
+aiogram==2.25.1
+SQLAlchemy==2.0.9
+pymysql
